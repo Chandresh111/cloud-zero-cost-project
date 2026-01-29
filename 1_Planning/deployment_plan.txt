@@ -1,0 +1,11 @@
+Deployment Plan:
+
+1. Create AWS account and enable billing alerts.
+2. Prepare IAM users with limited permissions.
+3. Create S3 bucket for static website hosting.
+4. Upload website files and enable public access.
+5. Launch EC2 Free Tier instance.
+6. Deploy application using shell script.
+7. Enable monitoring and logging.
+8. Validate services.
+9. Stop EC2 instance after testing.

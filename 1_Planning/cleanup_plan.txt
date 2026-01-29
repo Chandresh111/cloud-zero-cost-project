@@ -1,0 +1,8 @@
+Cleanup Plan:
+
+1. Delete S3 buckets and hosted objects.
+2. Terminate EC2 instances.
+3. Delete IAM users and roles.
+4. Remove security groups.
+5. Verify no active resources in AWS console.
+6. Confirm billing shows zero usage.
